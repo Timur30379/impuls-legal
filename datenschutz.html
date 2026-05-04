@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="de" xml:lang="de">
+<head>
+  <meta charset="utf-8" />
+  <meta name="generator" content="pandoc" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes" />
+  <title>Datenschutz · Impuls</title>
+  <style>
+    code{white-space: pre-wrap;}
+    span.smallcaps{font-variant: small-caps;}
+    span.underline{text-decoration: underline;}
+    div.column{display: inline-block; vertical-align: top; width: 50%;}
+    div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+    ul.task-list{list-style: none;}
+  </style>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+<header id="title-block-header">
+<h1 class="title">Datenschutz · Impuls</h1>
+</header>
+<h1 id="datenschutzerklärung-impuls">Datenschutzerklärung — Impuls</h1>
+<p><strong>Stand:</strong> 4. Mai 2026 <strong>Status:</strong> Entwurf — vor TestFlight juristisch prüfen lassen. <strong>Geltungsbereich:</strong> Mobile App „Impuls" für iOS (Bundle-Identifier <code>Timur.Umfragen-Politik</code> — Display-Name „Impuls").</p>
+<blockquote>
+<p><strong>Hinweis (interner Entwurfsstatus, nicht in der App-Version anzeigen):</strong> Diese Datenschutzerklärung ist ein technisch belastbarer Entwurf. Die Felder in geschweiften Klammern <code>{…}</code> müssen vor Veröffentlichung mit verifizierten Werten ersetzt werden. Empfohlen: kurze juristische Prüfung durch einen IT-Rechtsanwalt oder einen DSGVO-Konformitätsdienst (z. B. ePrivacy, eRecht24). Solange die App keine Werbung schaltet, keine Analytics-Tracker einsetzt und keine Drittanbieter-SDKs außer Supabase und Apple-Push nutzt, ist der Aufwand überschaubar.</p>
+</blockquote>
+<hr />
+<h2 id="verantwortliche-stelle">1. Verantwortliche Stelle</h2>
+<p>Verantwortlich für die Datenverarbeitung im Rahmen dieser App ist:</p>
+<blockquote>
+<p>{VOLLSTÄNDIGER NAME} {STRASSE UND HAUSNUMMER} {PLZ} {ORT} {LAND}</p>
+</blockquote>
+<p>E-Mail: <code>Timurf.c@icloud.com</code></p>
+<p>Falls eine USt-IdNr. vorhanden ist: <code>{USt-IdNr.}</code> (sonst Eintrag entfernen).</p>
+<p>Diese App wird von einer natürlichen Person als Privatprojekt betrieben. Es besteht kein Unternehmen und kein Datenschutzbeauftragter — die Verantwortlichkeit liegt vollständig bei der oben genannten Person.</p>
+<hr />
+<h2 id="begriffe-und-rechtsrahmen">2. Begriffe und Rechtsrahmen</h2>
+<p>Maßgeblich ist die Verordnung (EU) 2016/679 (Datenschutz-Grundverordnung, „DSGVO"), das Bundesdatenschutzgesetz (BDSG) sowie ergänzend das Telekommunikation-Telemedien-Datenschutz-Gesetz (TTDSG). Die Begriffe in dieser Erklärung folgen den Definitionen aus Art. 4 DSGVO.</p>
+<hr />
+<h2 id="was-die-app-speichert-und-sendet">3. Was die App speichert und sendet</h2>
+<h3 id="pseudonyme-geräte-kennung-device-id">3.1 Pseudonyme Geräte-Kennung („Device-ID")</h3>
+<p>Beim ersten Start der App wird lokal auf deinem Gerät eine zufällig erzeugte Zeichenkette (UUID, z. B. <code>8C7E1F4A-…</code>) erstellt und in den geschützten App-Einstellungen (<code>UserDefaults</code>) abgelegt. Diese Kennung enthält keinen Bezug zu deiner Person, deinem Apple-Account, deiner Telefonnummer oder anderen Identifikatoren. Sie ist nicht die <code>IDFV</code>-/<code>IDFA</code>-Kennung von Apple. Du kannst sie löschen, indem du die App deinstallierst.</p>
+<p><strong>Zweck:</strong> technische Zuordnung deiner Stimmen, deines Werteprofils und deines Push-Tokens zu einem konsistenten Pseudonym, damit du beim Wiederöffnen deine eigenen Antworten siehst und die App nicht versehentlich Mehrfach-Stimmen pro Gerät zulässt. <strong>Rechtsgrundlage:</strong> berechtigtes Interesse, Art. 6 Abs. 1 lit. f DSGVO — die App ist ohne Pseudonym technisch nicht spielbar (kein Schutz vor Doppel-Voting, keine Zuordnung von Antwort zu Werteprofil). <strong>Speicherdauer:</strong> unbegrenzt, solange die App installiert ist; gelöscht bei Deinstallation.</p>
+<h3 id="antworten-abstimmungen-werteprofil-daten">3.2 Antworten, Abstimmungen, Werteprofil-Daten</h3>
+<p>Während du die App nutzt, sendet sie die folgenden Daten an einen Server:</p>
+<ul>
+<li>Antworten auf Themenfragen, Szenarien-Auswahlen, Kanzler-Szenarien</li>
+<li>Abgeleitete Werteprofil-Achsen (sechs Werte zwischen -1 und +1)</li>
+<li>Optionale Koalitions-Zufriedenheits-Bewertung</li>
+<li>Optionale freiwillige Demografie-Angaben (sofern in der App eingegeben)</li>
+</ul>
+<p>Jede Übertragung wird mit der pseudonymen Geräte-Kennung verknüpft. Es werden <strong>keine</strong> Klarnamen, E-Mail-Adressen, Telefonnummern, IP-Adressen oder andere personenbezogene Identifikatoren mitgesendet.</p>
+<p><strong>Zweck:</strong> Schwarmintelligenz-Anzeigen (z. B. „62 % der Nutzer stimmten anders ab"), persönliches Werteprofil über mehrere App-Starts hinweg, Daten-getriebene Visualisierungen. <strong>Rechtsgrundlage:</strong> Vertragsdurchführung gem. Art. 6 Abs. 1 lit. b DSGVO — die App-Funktionalität setzt diese Übertragung voraus. <strong>Speicherdauer:</strong> so lange das Pseudonym in der Datenbank existiert; auf Anfrage Löschung möglich (siehe Abschnitt 8).</p>
+<h3 id="push-token-sofern-aktiviert">3.3 Push-Token (sofern aktiviert)</h3>
+<p>Wenn du die App-Berechtigung für Push-Mitteilungen erteilst, übergibt iOS uns einen sogenannten APNs-Token. Dieser Token ist eine zufällig erzeugte Zeichenkette, die Apple deinem Gerät zuweist. Wir speichern diesen Token zusammen mit deiner pseudonymen Geräte-Kennung in unserer Datenbank, damit wir dir Push-Benachrichtigungen über neue Themen, Szenarien oder App-Updates schicken können.</p>
+<p><strong>Zweck:</strong> Versand von Push-Benachrichtigungen über App-relevante Inhalte. <strong>Rechtsgrundlage:</strong> Einwilligung gem. Art. 6 Abs. 1 lit. a DSGVO — die Berechtigung erteilst du aktiv über den iOS-Systemdialog. <strong>Widerruf:</strong> jederzeit über die iOS-Systemeinstellungen → Mitteilungen → Impuls. <strong>Speicherdauer:</strong> bis zum Widerruf der Berechtigung oder Deinstallation der App.</p>
+<h3 id="lokale-speicherung-in-der-app">3.4 Lokale Speicherung in der App</h3>
+<p>Folgende Daten werden ausschließlich lokal auf deinem Gerät abgelegt — sie verlassen das Gerät nicht:</p>
+<ul>
+<li>Onboarding-Status (welche Schritte du durchlaufen hast)</li>
+<li>Voting-Aktivitäts-Tracker (eine GitHub-Style-Heatmap deiner App-Nutzungstage)</li>
+<li>Werteprofil-Snapshot (Cache, damit die App offline reagieren kann)</li>
+<li>Scanner-Antworten und -Status</li>
+</ul>
+<p>Diese Daten liegen in den geschützten App-Einstellungen (<code>UserDefaults</code>) sowie in den App-Sandbox-Verzeichnissen, die iOS pro App isoliert. Sie werden gelöscht, sobald du die App deinstallierst.</p>
+<h3 id="was-wir-nicht-speichern-und-nicht-sehen">3.5 Was wir NICHT speichern und NICHT sehen</h3>
+<ul>
+<li>Keine IP-Adresse wird in unseren Tabellen abgelegt. (Hinweis: Cloud-Hoster Supabase erhält bei jeder Anfrage technisch die IP, siehe Abschnitt 4.)</li>
+<li>Keine Standortdaten.</li>
+<li>Keine Werbe-Identifier (IDFA / IDFV).</li>
+<li>Keine Mikrofon-, Kamera-, Foto-Bibliothek-, Kontakte-, Kalender-Daten.</li>
+<li>Kein Tracking über App-Grenzen hinweg. Die App nutzt das Apple-„App Tracking Transparency"-Framework nicht, weil sie kein Tracking betreibt.</li>
+</ul>
+<hr />
+<h2 id="empfänger-auftragsverarbeiter">4. Empfänger / Auftragsverarbeiter</h2>
+<h3 id="supabase-datenbank-hosting">4.1 Supabase (Datenbank-Hosting)</h3>
+<p>Die Datenbank, in die deine pseudonymen Antworten und Profile geschrieben werden, läuft bei:</p>
+<blockquote>
+<p><strong>Supabase, Inc.</strong> 970 Toa Payoh North #07-04 Singapur 318992 bzw. EU-Tochter Supabase Pte. Ltd., wenn EU-Region gewählt</p>
+</blockquote>
+<p><strong>Region des Datenbank-Servers:</strong> EU (London, <code>eu-west-2</code>).</p>
+<p>Die Datenverarbeitung findet damit innerhalb des EWR (Vereinigtes Königreich auf Basis des EU-Angemessenheitsbeschlusses für UK) statt. Eine Standardvertragsklausel-Stütze nach Art. 46 DSGVO ist deshalb für die Datenbank-Schicht nicht erforderlich. Sollte Supabase die Region wechseln oder das UK-Angemessenheitsregime aufgehoben werden, wird diese Erklärung aktualisiert.</p>
+<p>Mit Supabase besteht ein Auftragsverarbeitungsvertrag (Data Processing Agreement) gem. Art. 28 DSGVO; die Datenschutzerklärung von Supabase findest du unter <code>https://supabase.com/privacy</code>.</p>
+<p><strong>Zugriff Dritter:</strong> Supabase hat technisch Zugriff auf alle in der Datenbank gespeicherten Daten. Wir setzen Row-Level-Security-Regeln ein, damit der App-Client nur in für ihn vorgesehene Bereiche schreibt.</p>
+<h3 id="apple-push-notification-service-apns">4.2 Apple Push Notification Service (APNs)</h3>
+<p>Wenn du Push-Mitteilungen erhältst, läuft der Versand über den Apple-Dienst <strong>APNs</strong> (Sitz: Apple Inc., One Apple Park Way, Cupertino, CA 95014, USA). Apple erhält dabei den von Apple selbst vergebenen Push-Token sowie den von uns formulierten Mitteilungstext (Titel, Body, optionaler Payload). Apple ist eigenständig Verantwortlicher für die Push-Zustellung; die Apple-Datenschutzerklärung gilt zusätzlich (<code>https://www.apple.com/legal/privacy/</code>).</p>
+<p>Der Datentransfer in die USA ist gestützt auf das EU-US Data Privacy Framework, dem Apple beigetreten ist.</p>
+<h3 id="keine-weiteren-empfänger">4.3 Keine weiteren Empfänger</h3>
+<p>Die App nutzt keine weiteren externen Dienste. Insbesondere keine:</p>
+<ul>
+<li>Werbenetzwerke</li>
+<li>Analytics-Anbieter (kein Google Analytics, kein Firebase Analytics, kein Mixpanel etc.)</li>
+<li>Crash-Reporter (außer der opt-in Apple-Diagnose, falls vom Nutzer in iOS-Systemeinstellungen aktiviert)</li>
+<li>Social-Media-Plug-ins</li>
+<li>Login-Mechanismen Dritter</li>
+</ul>
+<hr />
+<h2 id="datentransfer-in-drittländer">5. Datentransfer in Drittländer</h2>
+<p>Wo personenbezogene Daten ein Drittland erreichen, gelten:</p>
+<ul>
+<li><strong>Supabase-Region eu-west-2 (London, Vereinigtes Königreich):</strong> Datenverarbeitung im UK auf Basis des EU-Angemessenheitsbeschlusses für das Vereinigte Königreich (Durchführungsbeschluss (EU) 2021/1772). Standardvertragsklauseln sind dadurch für die Datenbank-Schicht nicht erforderlich.</li>
+<li><strong>APNs (Apple, USA):</strong> EU-US Data Privacy Framework.</li>
+</ul>
+<hr />
+<h2 id="speicherdauer">6. Speicherdauer</h2>
+<table>
+<colgroup>
+<col style="width: 50%" />
+<col style="width: 50%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th>Datenart</th>
+<th>Speicherdauer</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Geräte-Kennung (lokal)</td>
+<td>bis Deinstallation</td>
+</tr>
+<tr class="even">
+<td>Antworten, Werteprofil (Datenbank)</td>
+<td>bis Löschanfrage oder bis das Pseudonym 24 Monate inaktiv ist (geplant; aktuell unbegrenzt)</td>
+</tr>
+<tr class="odd">
+<td>Push-Token</td>
+<td>bis Widerruf der Push-Berechtigung oder Deinstallation</td>
+</tr>
+<tr class="even">
+<td>Lokale Caches in der App</td>
+<td>bis Deinstallation</td>
+</tr>
+<tr class="odd">
+<td>Server-Logs bei Supabase</td>
+<td>gemäß Supabase-Standardrichtlinien (typischerweise 7–30 Tage)</td>
+</tr>
+</tbody>
+</table>
+<p>Sobald eine automatische Inaktivitäts-Bereinigung implementiert ist, wird sie hier konkret benannt.</p>
+<hr />
+<h2 id="welche-cookies-oder-ähnliche-technologien-werden-eingesetzt">7. Welche Cookies oder ähnliche Technologien werden eingesetzt?</h2>
+<p>Keine. Es handelt sich um eine native iOS-App ohne Web-View-Inhalte und ohne Cookie-Mechanismus.</p>
+<hr />
+<h2 id="deine-rechte">8. Deine Rechte</h2>
+<p>Du hast nach DSGVO insbesondere folgende Rechte gegenüber der verantwortlichen Stelle:</p>
+<ul>
+<li><strong>Auskunft</strong> (Art. 15 DSGVO) über die zu deinem Pseudonym gespeicherten Daten</li>
+<li><strong>Berichtigung</strong> unrichtiger Daten (Art. 16)</li>
+<li><strong>Löschung</strong> (Art. 17) — Hinweis: weil wir keine Verbindung zwischen Person und Pseudonym kennen, brauchen wir bei Löschanfragen das Pseudonym (siehe Abschnitt 8.1)</li>
+<li><strong>Einschränkung</strong> der Verarbeitung (Art. 18)</li>
+<li><strong>Datenübertragbarkeit</strong> (Art. 20)</li>
+<li><strong>Widerspruch</strong> (Art. 21)</li>
+<li><strong>Widerruf erteilter Einwilligungen</strong> (z. B. Push) jederzeit für die Zukunft</li>
+<li><strong>Beschwerde bei einer Aufsichtsbehörde</strong> (Art. 77) — zuständig ist die Datenschutzbehörde deines Wohnsitzlandes; in Deutschland z. B. Bayern, BfDI, Datenschutzbehörde NRW etc.</li>
+</ul>
+<h3 id="wie-du-deine-rechte-ausübst">8.1 Wie du deine Rechte ausübst</h3>
+<p>Schreib eine E-Mail an <code>Timurf.c@icloud.com</code> mit dem Betreff <strong>„Impuls: Datenschutzanfrage"</strong> und nenne, falls möglich, deine pseudonyme Geräte-Kennung. Du findest sie in der App unter <code>Mehr → Datenschutz → Geräte-Kennung anzeigen</code>. Ohne diese ID können wir deine Daten nicht zuverlässig zuordnen — wir empfehlen daher, sie vor der Anfrage einmal zu kopieren.</p>
+<p>Wir antworten ohne unangemessene Verzögerung, spätestens innerhalb der gesetzlichen Frist von einem Monat.</p>
+<hr />
+<h2 id="sicherheit">9. Sicherheit</h2>
+<ul>
+<li>Verbindung zwischen App und Supabase ist standardmäßig TLS-verschlüsselt.</li>
+<li>Datenbank-Zugriff aus der App nutzt einen Anon-Key, der durch Row-Level-Security-Regeln in der Datenbank eingeschränkt ist; Schreib- und Lese-Zugriff nur auf für die App vorgesehene Tabellen.</li>
+<li>Service-Role-Schlüssel oder Datenbank-Passwörter sind nicht in der App-Binary enthalten.</li>
+</ul>
+<p>Stand der technischen und organisatorischen Maßnahmen: siehe <code>SECURITY.md</code> im Quellcode-Repository.</p>
+<hr />
+<h2 id="kinder-und-jugendliche">10. Kinder und Jugendliche</h2>
+<p>Die App enthält Fragestellungen zu politischen Themen, die für Personen unter 17 Jahren ggf. nicht geeignet sind. Die geplante App-Store-Altersfreigabe ist 17+. Wenn du jünger bist, nutze die App bitte nur mit Zustimmung der Erziehungsberechtigten.</p>
+<hr />
+<h2 id="änderungen-dieser-erklärung">11. Änderungen dieser Erklärung</h2>
+<p>Diese Datenschutzerklärung kann sich aus rechtlichen oder technischen Gründen ändern (z. B. neue Region des Datenbank-Servers, neue eingebundene Dienste). Die jeweils aktuelle Fassung findest du in der App unter <code>Mehr → Datenschutz</code> und im Quellcode-Repository unter <code>PRIVACY_POLICY.md</code>.</p>
+<p>Der Stand am Anfang des Dokuments gibt das letzte Aktualisierungsdatum an. Wesentliche Änderungen werden im Repository-Changelog vermerkt; bei Erweiterung um zusätzliche Datenkategorien wird zusätzlich ein In-App-Hinweis bei nächstem App-Start angezeigt.</p>
+<hr />
+<h2 id="kontakt">12. Kontakt</h2>
+<p>Für Fragen zur Datenverarbeitung in dieser App:</p>
+<p>E-Mail: <code>Timurf.c@icloud.com</code> Postanschrift: siehe Abschnitt 1.</p>
+<hr />
+<h2 id="anhang-a-tabellarische-übersicht-für-die-app-store-connect-privacy-details">Anhang A — Tabellarische Übersicht für die App-Store-Connect-„Privacy Details"</h2>
+<p>Die folgende Übersicht ist für das Apple-„Privacy Nutrition Label" relevant. Sie ist nicht Teil der App-internen Anzeige, sondern hilft beim Ausfüllen von App-Store-Connect.</p>
+<table>
+<colgroup>
+<col style="width: 20%" />
+<col style="width: 20%" />
+<col style="width: 20%" />
+<col style="width: 20%" />
+<col style="width: 20%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th>Datenart</th>
+<th>Erfasst?</th>
+<th>Verknüpft mit Person?</th>
+<th>Genutzt für Tracking?</th>
+<th>Zweck</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Identifier (Geräte-Kennung)</td>
+<td>Ja</td>
+<td>Nein (pseudonym)</td>
+<td>Nein</td>
+<td>App-Funktionalität</td>
+</tr>
+<tr class="even">
+<td>Push-Token</td>
+<td>Ja (bei Berechtigung)</td>
+<td>Nein</td>
+<td>Nein</td>
+<td>Push-Mitteilungen</td>
+</tr>
+<tr class="odd">
+<td>User-Antworten / Voting</td>
+<td>Ja</td>
+<td>Nein</td>
+<td>Nein</td>
+<td>App-Funktionalität, Personalisierung</td>
+</tr>
+<tr class="even">
+<td>Werteprofil-Achsen</td>
+<td>Ja</td>
+<td>Nein</td>
+<td>Nein</td>
+<td>App-Funktionalität, Personalisierung</td>
+</tr>
+<tr class="odd">
+<td>Optionale Demografie</td>
+<td>Ja (wenn vom User eingegeben)</td>
+<td>Nein</td>
+<td>Nein</td>
+<td>Aggregierte Visualisierung</td>
+</tr>
+<tr class="even">
+<td>IP-Adresse</td>
+<td>Nein (App speichert nicht; Supabase Server-Logs ggf.)</td>
+<td>Nein</td>
+<td>Nein</td>
+<td>—</td>
+</tr>
+<tr class="odd">
+<td>Standort</td>
+<td>Nein</td>
+<td>—</td>
+<td>—</td>
+<td>—</td>
+</tr>
+<tr class="even">
+<td>Kontaktdaten</td>
+<td>Nein</td>
+<td>—</td>
+<td>—</td>
+<td>—</td>
+</tr>
+<tr class="odd">
+<td>Browsing-/Search-History</td>
+<td>Nein</td>
+<td>—</td>
+<td>—</td>
+<td>—</td>
+</tr>
+<tr class="even">
+<td>Audio/Video/Bilder</td>
+<td>Nein</td>
+<td>—</td>
+<td>—</td>
+<td>—</td>
+</tr>
+<tr class="odd">
+<td>Werbe-Identifier (IDFA)</td>
+<td>Nein</td>
+<td>—</td>
+<td>—</td>
+<td>—</td>
+</tr>
+<tr class="even">
+<td>Crash-Logs</td>
+<td>Nur Apple-Diagnose, falls vom Nutzer aktiviert</td>
+<td>Nein</td>
+<td>Nein</td>
+<td>Stabilitätsanalyse</td>
+</tr>
+<tr class="odd">
+<td>Performance-Daten</td>
+<td>Nein</td>
+<td>—</td>
+<td>—</td>
+<td>—</td>
+</tr>
+<tr class="even">
+<td>Andere</td>
+<td>Nein</td>
+<td>—</td>
+<td>—</td>
+<td>—</td>
+</tr>
+</tbody>
+</table>
+</body>
+</html>
